@@ -13,6 +13,9 @@ import ProtectedRoute from './components/ProtectedRoute';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import EmployeeList from './pages/EmployeeList';
+import AddEmployee from './pages/AddEmployee';
+import EditEmployee from './pages/EditEmployee';
+import EmployeeDetails from './pages/EmployeeDetails';
 import NotFound from './pages/NotFound';
 
 export default function App() {
@@ -34,6 +37,21 @@ export default function App() {
                         <Route
                             path="/employees"
                             element={<EmployeeList />}
+                        />
+
+                        <Route
+                            path="/employees/add"
+                            element={<AddEmployee />}
+                        />
+
+                        <Route
+                            path="/employees/:id"
+                            element={<EmployeeDetails />}
+                        />
+
+                        <Route
+                            path="/employees/:id/edit"
+                            element={<EditEmployee />}
                         />
                     </Route>
 
